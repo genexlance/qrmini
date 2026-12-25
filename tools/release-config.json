@@ -1,0 +1,11 @@
+{
+  "slug": "qrmini",
+  "main": "qrmini.php",
+  "repo": "genexlance/qrmini",
+  "roots": [
+    "qrmini.php",
+    "assets",
+    "blocks",
+    "includes"
+  ]
+}

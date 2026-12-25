@@ -3,9 +3,10 @@
  * Plugin Name: MiniQR
  * Plugin URI: https://genexmarketing.com
  * Description: A WordPress plugin to build UTM tracking URLs, shorten them, and generate QR codes.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 5.8
  * Requires PHP: 7.4
+ * Update URI: https://github.com/genexlance/qrmini
  * Author: Genex Marketing Agency Ltd
  * Author URI: https://genexmarketing.com
  * License: GPL v2 or later
@@ -18,10 +19,14 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
+require_once plugin_dir_path( __FILE__ ) . 'includes/class-gx-github-updates.php';
+MiniQR_Github_Updates::hooks( __FILE__ );
+
+
 // Define plugin constants
 define('XQR_PLUGIN_PATH', plugin_dir_path(__FILE__));
 define('XQR_PLUGIN_URL', plugin_dir_url(__FILE__));
-define('XQR_PLUGIN_VERSION', '1.0.0');
+define('XQR_PLUGIN_VERSION', '1.0.1');
 define('XQR_DB_VERSION', '1.0');
 define('XQR_TABLE_NAME', 'xqr_short_urls');
 
